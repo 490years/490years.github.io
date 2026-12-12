@@ -1065,6 +1065,9 @@ h2:hover .heading-anchor, .heading-anchor:focus-visible, .heading-anchor:hover {
   display: grid;
   place-items: center;
 }
+/* `display: grid` above overrides the browser's own `dialog:not([open]) { display: none }`, so a closed
+   lightbox stayed on screen at the end of <body>. Hide it again whenever it is not open. */
+.lightbox:not([open]) { display: none; }
 .lightbox[open] { animation: lightbox-in var(--dur-base) var(--ease-out); }
 @keyframes lightbox-in { from { opacity: 0; } to { opacity: 1; } }
 .lightbox::backdrop { background: rgba(19,27,42,0.84); }
