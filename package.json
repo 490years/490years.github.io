@@ -1,0 +1,38 @@
+{
+  "name": "490years",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The 490 Year Prophecy, built with Next.js as a static export.",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "predev": "node scripts/copy-evidence.mjs && node scripts/font-subset.mjs",
+    "dev": "next dev",
+    "prebuild": "node scripts/copy-evidence.mjs && node scripts/font-subset.mjs",
+    "build": "next build",
+    "postbuild": "node scripts/inject-csp.mjs && node scripts/check-font-coverage.mjs",
+    "typecheck": "tsc --noEmit",
+    "check:fidelity": "node scripts/fidelity-check.mjs",
+    "port:content": "node scripts/port-content.mjs",
+    "fonts:subset": "node scripts/font-subset.mjs"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwind-merge": "^3.7.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "cheerio": "^1.2.0",
+    "postcss": "^8.5.35",
+    "subset-font": "^2.10.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2"
+  }
+}

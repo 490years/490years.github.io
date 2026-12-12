@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Evidence images are copied from evidence/ into public/ at build time (scripts/copy-evidence.mjs)
+public/evidence/
+
+# local tool output (Playwright CLI sessions and browser screenshots)
+.playwright-cli/
+.screenshots/
+
+# misc
+.DS_Store
+*.log
+npm-debug.log*
+.env*.local
+.vercel
+
+# Subset fonts are generated from fonts/ before dev and build (scripts/font-subset.mjs)
+app/fonts/

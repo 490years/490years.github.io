@@ -1,0 +1,190 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://490years.com/#website",
+      "url": "https://490years.com/",
+      "name": "The 490 Year Prophecy",
+      "alternateName": "490years.com",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://490years.com/#article",
+      "isPartOf": {
+        "@id": "https://490years.com/#website"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://490years.com/"
+      },
+      "url": "https://490years.com/",
+      "headline": "The 490 Year Prophecy — Historicism and empiric data as evidence that Jesus is God",
+      "description": "Daniel 9's 490-year prophecy traced from Artaxerxes' decree (~457 BC) to ~34 AD, using archaeology and the Dead Sea Scrolls to argue Jesus is God.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://490years.com/og-image.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "inLanguage": "en",
+      "datePublished": "2026-07-26",
+      "dateModified": "2026-09-18",
+      "author": {
+        "@type": "Person",
+        "name": "diatheke"
+      },
+      "keywords": "Daniel 9, Daniel 9:24-27, Seventy Weeks, 70 weeks, 490-year prophecy, calculations for daniel 9's seventy weeks, calculations for seventy weeks, prophetic week, 3.5 years, 7 years, 490 years, Artaxerxes decree, Ezra 7, 457 BCE, 457 BC, 30 CE, 30 AD, 33 CE, 33 AD, 34 CE, 34 AD, crucifixion date, when did Jesus die, historicist interpretation, 360-day prophetic year, Dead Sea Scrolls, Qumran, Melchizedek, Son of God, Pilate Stone, Elephantine Papyri, Cyrus Cylinder, Rashi, Seder Olam, Messiah, Jesus, Jesus is God",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Ezra 7",
+          "sameAs": "https://en.wikipedia.org/wiki/Ezra_7"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Book of Daniel",
+          "sameAs": "https://en.wikipedia.org/wiki/Book_of_Daniel"
+        },
+        {
+          "@type": "Thing",
+          "name": "Seventy weeks prophecy (Daniel 9:24–27)",
+          "sameAs": "https://en.wikipedia.org/wiki/Prophecy_of_Seventy_Weeks"
+        },
+        {
+          "@type": "Thing",
+          "name": "Seventy weeks",
+          "sameAs": "https://en.wikipedia.org/wiki/Prophecy_of_Seventy_Weeks"
+        },
+        {
+          "@type": "Thing",
+          "name": "70 weeks",
+          "sameAs": "https://en.wikipedia.org/wiki/Prophecy_of_Seventy_Weeks"
+        },
+        {
+          "@type": "Thing",
+          "name": "490 years",
+          "sameAs": "https://en.wikipedia.org/wiki/Prophecy_of_Seventy_Weeks"
+        },
+        {
+          "@type": "Thing",
+          "name": "490 year",
+          "sameAs": "https://en.wikipedia.org/wiki/Prophecy_of_Seventy_Weeks"
+        },
+        {
+          "@type": "Thing",
+          "name": "490 year prophecy",
+          "sameAs": "https://en.wikipedia.org/wiki/Prophecy_of_Seventy_Weeks"
+        },
+        {
+          "@type": "Thing",
+          "name": "Daniel 9:24-27",
+          "sameAs": "https://en.wikipedia.org/wiki/Prophecy_of_Seventy_Weeks"
+        },
+        {
+          "@type": "Person",
+          "name": "Jesus",
+          "sameAs": "https://en.wikipedia.org/wiki/Jesus"
+        },
+        {
+          "@type": "Person",
+          "name": "Messiah",
+          "sameAs": "https://en.wikipedia.org/wiki/Messiah"
+        },
+        {
+          "@type": "Thing",
+          "name": "crucifixion date",
+          "sameAs": "https://en.wikipedia.org/wiki/Crucifixion_of_Jesus"
+        },
+        {
+          "@type": "Thing",
+          "name": "Historicism (Christian eschatology)",
+          "sameAs": "https://en.wikipedia.org/wiki/Historicism_(Christianity)"
+        }
+      ],
+      "mentions": [
+        {
+          "@type": "Person",
+          "name": "Artaxerxes I",
+          "sameAs": "https://en.wikipedia.org/wiki/Artaxerxes_I"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Book of Ezra",
+          "sameAs": "https://en.wikipedia.org/wiki/Book_of_Ezra"
+        },
+        {
+          "@type": "Thing",
+          "name": "Cyrus Cylinder",
+          "sameAs": "https://en.wikipedia.org/wiki/Cyrus_Cylinder"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Elephantine papyri",
+          "sameAs": "https://en.wikipedia.org/wiki/Elephantine_papyri"
+        },
+        {
+          "@type": "Person",
+          "name": "Tiberius",
+          "sameAs": "https://en.wikipedia.org/wiki/Tiberius"
+        },
+        {
+          "@type": "Person",
+          "name": "Pontius Pilate",
+          "sameAs": "https://en.wikipedia.org/wiki/Pontius_Pilate"
+        },
+        {
+          "@type": "Thing",
+          "name": "Pilate stone",
+          "sameAs": "https://en.wikipedia.org/wiki/Pilate_stone"
+        },
+        {
+          "@type": "Person",
+          "name": "Saint Stephen",
+          "sameAs": "https://en.wikipedia.org/wiki/Saint_Stephen"
+        },
+        {
+          "@type": "Person",
+          "name": "Antiochus IV Epiphanes",
+          "sameAs": "https://en.wikipedia.org/wiki/Antiochus_IV_Epiphanes"
+        },
+        {
+          "@type": "Thing",
+          "name": "Second Temple",
+          "sameAs": "https://en.wikipedia.org/wiki/Second_Temple"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Dead Sea Scrolls",
+          "sameAs": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+        },
+        {
+          "@type": "Place",
+          "name": "Qumran",
+          "sameAs": "https://en.wikipedia.org/wiki/Qumran"
+        },
+        {
+          "@type": "Person",
+          "name": "Melchizedek",
+          "sameAs": "https://en.wikipedia.org/wiki/Melchizedek"
+        },
+        {
+          "@type": "Person",
+          "name": "Rashi",
+          "sameAs": "https://en.wikipedia.org/wiki/Rashi"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Seder Olam Rabbah",
+          "sameAs": "https://en.wikipedia.org/wiki/Seder_Olam_Rabbah"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Babylonian Talmud",
+          "sameAs": "https://en.wikipedia.org/wiki/Babylonian_Talmud"
+        }
+      ]
+    }
+  ]
+}
