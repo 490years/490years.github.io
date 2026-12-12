@@ -1,0 +1,10 @@
+/* Tailwind v4 for utilities and theme tokens.
+   Preflight is deliberately NOT imported in this phase: its resets (h2/ul/blockquote margins, list
+   styles, img display) would change how the ported article looks. The designer can add
+   `@import "tailwindcss";` back when the design is rebuilt. Article and design styles live in design.css. */
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+/* Keep generated Tailwind utilities out of the legacy HTML and the design mockups. */
+@source not "../legacy";
+@source not "../design";
